@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airi Song Request</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+    <h1 class="title">AIRI</h1>
+    <h2 class="subtitle">SONG REQUEST</h2>
+
+    <p class="description">
+        Request your favorite song<br>
+        and I'll try to play it for you!
+    </p>
+
+    <form id="requestForm" class="card">
+
+        <input
+            type="text"
+            id="from_name"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            id="from_email"
+            placeholder="Your Email"
+            required
+        >
+
+        <input
+            type="text"
+            id="song_name"
+            placeholder="Song Title"
+            required
+        >
+
+        <textarea
+            id="message"
+            placeholder="Message (Optional)"
+        ></textarea>
+
+        <button type="submit">
+            SEND REQUEST
+        </button>
+
+    </form>
+
+</div>
+
+<button id="musicButton">
+    🔊 Music
+</button>
+
+<audio id="bgm" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
